@@ -1,7 +1,6 @@
-# fincore-plsql-spring-reconciliation
-DB-centric Spring Boot 3 &amp; Oracle PL/SQL engine featuring SimpleJdbcCall, FOR UPDATE locking, Packages, Audit Triggers &amp; Bulk processing.
+
  # 🏦 FinCore-PL: Enterprise Collection & Accounting Reconciliation Engine
-# 🏦 FinCore-PL: Kurumsal Tahsilat ve Muhasebe Mutabakat Motoru
+
 
 ![Area](https://img.shields.io/badge/Area-Enterprise%20Backend-blue)
 ![Database](https://img.shields.io/badge/Database-Oracle%20PL%2FSQL-red)
@@ -53,7 +52,7 @@ FinCore-PL solves these bottlenecks by shifting the heavy lifting to the **Datab
 * **Interactive API Docs:** Built-in Swagger UI for instant endpoint testing.
 
 ---
-
+# 🏦 FinCore-PL: Kurumsal Tahsilat ve Muhasebe Mutabakat Motoru
 ## 🇹🇷 Dokümantasyon
 
 ### 📌 Özet
