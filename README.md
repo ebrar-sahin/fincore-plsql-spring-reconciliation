@@ -10,7 +10,7 @@
 
 ---
 
-## 🇬🇧 English Documentation
+## ![EN](https://img.shields.io/badge/EN-English-blue) Documentation
 
 ### 📌 Summary
 **FinCore-PL** is an enterprise-grade financial transaction and end-of-day reconciliation engine designed specifically for Oracle-centric banking and consulting environments. Instead of pulling heavy data sets into the Java application layer, this architecture delegates critical business logic, row-level locking, commission calculation, and atomic transfers directly to **Oracle PL/SQL Packages & Stored Procedures**, using **Spring Boot** strictly for REST API orchestration and connection pooling.
@@ -53,7 +53,7 @@ FinCore-PL solves these bottlenecks by shifting the heavy lifting to the **Datab
 
 ---
 # 🏦 FinCore-PL: Kurumsal Tahsilat ve Muhasebe Mutabakat Motoru
-## 🇹🇷 Dokümantasyon
+## ![TR](https://img.shields.io/badge/TR-Türkçe-red) Dokümantasyon
 
 ### 📌 Özet
 **FinCore-PL**, özellikle Oracle odaklı bankacılık, finans ve teknoloji danışmanlığı ekosistemleri için tasarlanmış kurumsal düzeyde bir tahsilat ve gün sonu muhasebe mutabakat motorudur. Veriyi Java uygulama katmanına çekip bellekte işlemek yerine; kritik iş mantığını, satır kilitleme (row-level locking), komisyon hesaplama ve atomik para transferi işlemlerini doğrudan **Oracle PL/SQL Package ve Stored Procedure** katmanına devreder. **Spring Boot** ise yalnızca REST API orkestrasyonu ve bağlantı havuzu (Connection Pool) yönetimi için kullanılır.
